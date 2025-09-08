@@ -1,7 +1,7 @@
 # Operating Systems – Assignment 3  
-### Memory Management & Multi-process Logging (Spring 2025)
+### Memory Management & Multi-process Logging 
 
-This project is part of **Operating Systems Course**.  
+This project is part of **Operating Systems Course** (Spring 2025, Ben-Gurion University). 
 It extends the xv6 operating system to support **shared memory** between processes and builds a **multi-process logging system** on top of it.
 
 ---
